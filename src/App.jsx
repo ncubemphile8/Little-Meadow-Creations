@@ -52,6 +52,7 @@ const productPhotos={
   'diaper-clutch':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/ea3f6c3c-6e54-46a7-b6ae-664a8e2851fa.png",
   'teething-ring':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/292cbe09-282d-4abb-828c-8e83007a98ad.webp",
   'block-blanket':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/b1adcbbd-5000-43d2-9ed4-23481a081640.webp",
+  'flower-crown':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/b5d5eb8e-bddf-4bbb-babd-e42b3ddb70f5.png",
   'baby-vellies-two-tone':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/b31f72a4-ed64-470b-b8d0-676e0aa4244c.webp",
   'leather-dummy-clips':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/a237b75b-7742-4eb5-b1af-18c422abdf01.jpg",
   'cosmetic-bag':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/f83faa33-1b08-4e67-ad5b-03a647de75b4.webp",
