@@ -46,6 +46,7 @@ const productPhotos={
   'toddler-backpack':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/7395d827-2457-41ba-bf70-79a1de975ec9.webp",
   'wooden-rifle':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/15439c37-b6ef-44bf-811d-70ef521be9fd.webp",
   'sensory-block':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/2a31604e-fff6-4b1c-947c-e4f7aba21d64.webp",
+  'baby-vellies':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/496c908a-021e-4034-b433-24be6193cdb2.webp",
   'baby-funky-vellies':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/6ce4477e-09f3-47ed-a8a4-79507afd2db8.webp",
   'christmas-candle':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/e6a60397-bd66-4ba8-bd34-4cbc45af6861.webp",
   'diaper-clutch':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/8235a943-294c-4426-8b9c-f2fb275b1136.webp",
