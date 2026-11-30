@@ -40,7 +40,7 @@ const media={
   brandMark:"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/1ce8dd35-1b78-4a81-8f66-b2f4b5f35ff3.webp",brandLogo:"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/01213332-c6f1-4c9d-acf3-2942378ac678.webp",film:"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/519c47b8-3bda-4d43-b2f6-c7879d8519c3.webp"
 };
 const productPhotos={
-  'nordic-baby-girl-box':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/0d36b5f9-9bd3-4318-9dad-55b69c546f24.webp",
+  'nordic-baby-girl-box':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/e703770e-4e26-4f09-9552-832435a5ebd2.webp",
   'boerseep-block':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/b80249fb-63ea-4577-be8f-ee12e87bab51.webp",
   'charcoal-boerseep':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/d1c7ac6d-119a-4c55-8292-cad3f3b379a6.webp",
   'boerseep-combo':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/d0948435-5c83-4a4a-b6a9-f94eeca5d993.webp",
@@ -51,14 +51,13 @@ const productPhotos={
   'toddler-backpack':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/7395d827-2457-41ba-bf70-79a1de975ec9.webp",
   'wooden-rifle':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/15439c37-b6ef-44bf-811d-70ef521be9fd.webp",
   'sensory-block':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/2a31604e-fff6-4b1c-947c-e4f7aba21d64.webp",
-  'block-blanket':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/b1adcbbd-5000-43d2-9ed4-23481a081640.webp",
-  'baby-vellies':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/496c908a-021e-4034-b433-24be6193cdb2.webp",
   'baby-funky-vellies':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/6ce4477e-09f3-47ed-a8a4-79507afd2db8.webp",
   'dummy-clip':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/f338b582-942c-4072-bfff-496ac15c3855.webp",
   'diaper-clutch':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/8235a943-294c-4426-8b9c-f2fb275b1136.webp",
   'teething-ring':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/292cbe09-282d-4abb-828c-8e83007a98ad.webp",
   'muslim-blanket':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/7f6cad4c-bc31-4c46-af1e-fa862dac73ba.webp",
-  'floor-turtle':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/ad2da56e-99d2-4b18-b23b-8148809a8594.webp"
+  'floor-turtle':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/ad2da56e-99d2-4b18-b23b-8148809a8594.webp",
+  'christmas-candle':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/e6a60397-bd66-4ba8-bd34-4cbc45af6861.webp"
 };
 function ProductImage({product,className=''}){const[failed,setFailed]=useState(false),photo=productPhotos[product.id]||(product.id==='market'?media.market:null);if(!photo||failed)return <div className={'product-photo photo-placeholder '+className} role="img" aria-label={product.name+' photograph unavailable'}><span>{product.name}</span><small>Photo being updated</small></div>;return <img className={'product-photo '+className} src={photo} alt={product.name} loading={className.includes('detail-photo')?'eager':'lazy'} decoding="async" width="400" height="500" onError={()=>setFailed(true)}/>;}
 function Header(){const[open,setOpen]=useState(false),{items}=useCart(),count=items.reduce((n,x)=>n+x.qty,0),links=[['Home','/'],['Shop','/shop'],['Gift Boxes','/gift-boxes'],['Our Story','/about'],['Contact','/contact']];return <header className="site-header"><Link to="/" className="site-brand" onClick={()=>setOpen(false)}><img src={media.brandMark} className="brand-mark-image" alt=""/><span className="brand-wordmark">Little Meadow<small>CREATIONS</small></span></Link><button className="menu-toggle" onClick={()=>setOpen(!open)} aria-label="Toggle navigation">{open?<X/>:<Menu/>}</button><nav className={open?'site-nav open':'site-nav'}>{links.map(([n,p])=><Link key={p} to={p} onClick={()=>setOpen(false)}>{n}</Link>)}</nav><Link className="bag-link" to="/cart" aria-label={'Shopping bag, '+count+' items'}><ShoppingBag size={19}/><span>{count}</span></Link></header>}
