@@ -49,10 +49,11 @@ const productPhotos={
   'baby-vellies':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/496c908a-021e-4034-b433-24be6193cdb2.webp",
   'baby-funky-vellies':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/6ce4477e-09f3-47ed-a8a4-79507afd2db8.webp",
   'christmas-candle':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/e6a60397-bd66-4ba8-bd34-4cbc45af6861.webp",
-  'diaper-clutch':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/8235a943-294c-4426-8b9c-f2fb275b1136.webp",
+  'diaper-clutch':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/ea3f6c3c-6e54-46a7-b6ae-664a8e2851fa.png",
   'teething-ring':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/292cbe09-282d-4abb-828c-8e83007a98ad.webp",
   'block-blanket':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/b1adcbbd-5000-43d2-9ed4-23481a081640.webp",
   'baby-vellies-two-tone':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/b31f72a4-ed64-470b-b8d0-676e0aa4244c.webp",
+  'leather-dummy-clips':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/a237b75b-7742-4eb5-b1af-18c422abdf01.jpg",
   'cosmetic-bag':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/f83faa33-1b08-4e67-ad5b-03a647de75b4.webp",
   'boerseep-block':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/b705caf5-a680-4825-aa0e-ca5b77053bad.webp",
   'boerseep-combo':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/74b79ce2-f081-4abe-9085-0f3d927aa68a.webp"
