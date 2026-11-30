@@ -40,6 +40,7 @@ const media={
   brandMark:"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/1ce8dd35-1b78-4a81-8f66-b2f4b5f35ff3.webp",brandLogo:"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/01213332-c6f1-4c9d-acf3-2942378ac678.webp",film:"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/519c47b8-3bda-4d43-b2f6-c7879d8519c3.webp"
 };
 const productPhotos={
+  'nordic-baby-girl-box':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/0d36b5f9-9bd3-4318-9dad-55b69c546f24.webp",
   'boerseep-block':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/d1c7ac6d-119a-4c55-8292-cad3f3b379a6.webp",
   'boerseep-combo':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/d0948435-5c83-4a4a-b6a9-f94eeca5d993.webp",
   'wooden-bird':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/c55b5df5-d8b2-42ce-897a-6116a67ed6ce.webp",
@@ -48,7 +49,7 @@ const productPhotos={
   'muslim-blanket':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/7f6cad4c-bc31-4c46-af1e-fa862dac73ba.webp",
   'blanket-combo':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/4636d699-0ed0-4462-aa2a-fa8b5949db83.webp",
   'two-bunnies':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/519e8773-36b9-4a18-a620-87fa561401bb.webp",
-  'block-blanket':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/4636d699-0ed0-4462-aa2a-fa8b5949db83.webp",
+  'block-blanket':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/b1adcbbd-5000-43d2-9ed4-23481a081640.webp",
   'teething-ring':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/292cbe09-282d-4abb-828c-8e83007a98ad.webp",
   'sensory-block':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/2a31604e-fff6-4b1c-947c-e4f7aba21d64.webp",
   'diaper-clutch':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/8235a943-294c-4426-8b9c-f2fb275b1136.webp",
@@ -59,8 +60,8 @@ const productPhotos={
   'flower-crown':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/15439c37-b6ef-44bf-811d-70ef521be9fd.webp",
   'pacifier':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/1e9b8b5c-c247-49b6-813c-487929f387dc.webp",
   'wooden-rifle':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/15439c37-b6ef-44bf-811d-70ef521be9fd.webp",
-  'whale-toy':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/4636d699-0ed0-4462-aa2a-fa8b5949db83.webp",
-  'goose':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/c55b5df5-d8b2-42ce-897a-6116a67ed6ce.webp",
+  'whale-toy':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/5637fcc7-f28b-4a91-b53d-90427b130f51.webp",
+  'goose':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/995f3879-574a-45bc-a4b0-5c091f07a7a3.webp",
   'wooden-car':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/a904e09c-1757-4037-a4ba-e34dddb7c4d4.webp",
   'toddler-backpack':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/7395d827-2457-41ba-bf70-79a1de975ec9.webp",
   'safari-girls':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/05f30a04-2266-4629-a4b0-c1608e2db20d.webp",
