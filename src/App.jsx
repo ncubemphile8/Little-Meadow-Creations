@@ -53,6 +53,7 @@ const productPhotos={
   'sensory-block':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/2a31604e-fff6-4b1c-947c-e4f7aba21d64.webp",
   'block-blanket':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/b1adcbbd-5000-43d2-9ed4-23481a081640.webp",
   'baby-vellies':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/496c908a-021e-4034-b433-24be6193cdb2.webp",
+  'baby-funky-vellies':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/6ce4477e-09f3-47ed-a8a4-79507afd2db8.webp",
   'dummy-clip':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/f338b582-942c-4072-bfff-496ac15c3855.webp",
   'diaper-clutch':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/8235a943-294c-4426-8b9c-f2fb275b1136.webp",
   'teething-ring':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/292cbe09-282d-4abb-828c-8e83007a98ad.webp",
