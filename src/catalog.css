@@ -126,3 +126,40 @@
 @media(max-width:650px){.product-options{padding:16px;margin:19px 0}.detail-photo{object-fit:contain;background:#f0eee7}}
 
 .photo-placeholder{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:18px;text-align:center;background:linear-gradient(145deg,#efede4,#e5e2d7)!important;color:#7b806e}.photo-placeholder:before{content:'✿';font:30px Georgia;color:#a7ad94}.photo-placeholder span{font:16px/1.35 Georgia,serif;color:#626c57}.photo-placeholder small{font:9px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#92917f}.product-options select{width:100%;padding:12px 13px;border:1px solid #dcd8ca;background:#fbfaf6;color:#5e6254;font:12px Arial,sans-serif;border-radius:2px;outline-color:#9ba58a}.primary-button:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+
+
+/* Gentle Christmas season — warm, understated and true to the Little Meadow palette */
+.site-header{position:sticky;isolation:isolate;height:112px;padding-top:20px;background:rgba(251,249,243,.97);border-bottom-color:#e6e0d3}
+.site-header:before{content:"A LITTLE CHRISTMAS MAGIC  ✦  HANDMADE GIFTS, MADE TO BE TREASURED  ✦";position:absolute;z-index:2;top:0;left:0;right:0;height:22px;display:flex;align-items:center;justify-content:center;background:#68745f;color:#f8f4e9;font:8px Arial,sans-serif;letter-spacing:2px;text-align:center}
+.site-brand{color:#68745f}
+.site-nav a{transition:color .2s}
+.site-nav a:hover{color:#9a746b}
+.bag-link{color:#68745f}
+.bag-link span{background:#eee8d9;color:#68745f}
+.home-hero{background:radial-gradient(circle at 91% 12%,rgba(174,153,113,.13) 0 2px,transparent 3px),radial-gradient(circle at 86% 18%,rgba(174,153,113,.11) 0 1.5px,transparent 2.5px),linear-gradient(120deg,#f3f0e8 0%,#f0eee5 58%,#e9e9df 100%)}
+.home-hero .eyebrow{color:#78846b}
+.hero-footnote{color:#9b7d6c}
+.hero-note-card{border-top:2px solid #b7a27d}
+.hero-note-card span{color:#8b775d}
+.hero-flower{color:#9ba58b}
+.intro-strip{background:#fbf9f3;border-block-color:#e9e3d7}
+.intro-strip span{color:#a77c70}
+.primary-button{background:#78866d;box-shadow:inset 0 0 0 1px rgba(220,207,172,.22)}
+.primary-button:hover{background:#66765d}
+.product-card-image{outline:1px solid rgba(179,157,119,.12);outline-offset:-1px}
+.product-card:hover .product-card-image{box-shadow:0 12px 28px rgba(91,83,65,.09)}
+.product-card-copy strong{color:#748066}
+.view-product{color:#77836b}
+.story-callout{background:radial-gradient(circle at 12% 20%,rgba(169,130,116,.10) 0 2px,transparent 3px),radial-gradient(circle at 88% 78%,rgba(169,130,116,.10) 0 2px,transparent 3px),#eeede3}
+.story-mark{color:#a67e72}
+.site-footer{background:#e7e8dc;border-top:1px solid #dedfd1}
+.footer-main p{color:#8b8170}
+.footer-bottom{border-color:#d4d7c9}
+.site-footer:after{content:"✦  WISHING YOU A GENTLE, JOYFUL CHRISTMAS  ✦";display:block;text-align:center;padding-top:22px;color:#7b866d;font:8px Arial,sans-serif;letter-spacing:2px}
+@media(max-width:650px){
+ .site-header{height:98px;padding-top:20px}
+ .site-header:before{height:20px;font-size:7px;letter-spacing:1.2px;padding-inline:8px}
+ .site-nav{top:98px}
+ .home-hero{background:radial-gradient(circle at 92% 10%,rgba(174,153,113,.13) 0 2px,transparent 3px),linear-gradient(145deg,#f3f0e8,#eeede3)}
+ .site-footer:after{font-size:7px;letter-spacing:1.3px}
+}
