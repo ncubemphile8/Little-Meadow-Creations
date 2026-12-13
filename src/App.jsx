@@ -37,8 +37,6 @@ const media={
   brandMark:"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/1ce8dd35-1b78-4a81-8f66-b2f4b5f35ff3.webp",brandLogo:"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/01213332-c6f1-4c9d-acf3-2942378ac678.webp",film:"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/519c47b8-3bda-4d43-b2f6-c7879d8519c3.webp"
 };
 const productPhotos={
-  'boerseep-block':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/b80249fb-63ea-4577-be8f-ee12e87bab51.webp",
-  'boerseep-combo':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/d0948435-5c83-4a4a-b6a9-f94eeca5d993.webp",
   'cuddle-bunny':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/34a7101a-b9de-459f-b3d3-ead5b26a40a1.webp",
   'nordic-baby-girl-box':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/e703770e-4e26-4f09-9552-832435a5ebd2.webp",
   'goose':"https://d2ol7oe51mr4n9.cloudfront.net/user_3JlBxAyut4hiS7XHQife3mH61Ba/995f3879-574a-45bc-a4b0-5c091f07a7a3.webp",
