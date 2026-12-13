@@ -268,3 +268,82 @@
  .site-footer:after{font-size:7px!important;letter-spacing:1.1px!important}
 }
 @media(max-width:370px){.mistletoe-right{display:block!important}}
+
+
+/* Christmas takeover — bolder festive details, still warm and handmade */
+.site-header{
+  border-bottom:3px solid #a34e48!important;
+  box-shadow:0 5px 18px rgba(92,58,48,.12)!important;
+}
+.site-header:after{
+  content:"";position:absolute;z-index:7;pointer-events:none;left:0;right:0;top:28px;height:18px;
+  background:
+   radial-gradient(circle,#f3d99c 0 3px,rgba(243,217,156,.22) 4px,transparent 8px) 4% 0/12.5% 18px,
+   radial-gradient(circle,#b95d54 0 3px,rgba(185,93,84,.18) 4px,transparent 8px) 10.25% 0/12.5% 18px,
+   radial-gradient(circle,#82946d 0 3px,rgba(130,148,109,.18) 4px,transparent 8px) 16.5% 0/12.5% 18px;
+  opacity:.95;
+}
+.christmas-ribbon{
+  height:34px!important;background:linear-gradient(90deg,#633b38,#9c5149 24%,#7c403d 50%,#9c5149 76%,#633b38)!important;
+  font-size:10px!important;letter-spacing:2.5px!important;font-weight:700!important;
+  box-shadow:0 3px 10px rgba(78,42,38,.25)!important;
+}
+.christmas-ribbon span{color:#f5d99b!important;font-size:16px!important;text-shadow:0 0 8px rgba(255,232,173,.5)}
+.site-header{height:124px!important;padding-top:34px!important}
+.mistletoe-hanging{width:132px!important;height:150px!important;top:30px!important;filter:drop-shadow(0 7px 7px rgba(62,69,49,.2))!important}
+.mistletoe-hanging svg path:nth-child(2){fill:#71885f!important;stroke:#435b40!important;stroke-width:1.8!important}
+.mistletoe-hanging svg circle{fill:#b84e48!important;stroke:#f6e3c6!important;stroke-width:1.5!important}
+.mistletoe-left{left:2%!important}.mistletoe-right{right:2%!important}
+.home-hero{
+ background:
+  radial-gradient(ellipse at 5% 5%,rgba(157,77,69,.13),transparent 27%),
+  radial-gradient(ellipse at 96% 92%,rgba(116,137,96,.2),transparent 30%),
+  linear-gradient(120deg,#f7f0e4 0%,#f2eee3 55%,#e7e9dc 100%)!important;
+ border-bottom:1px solid #ded2bb;
+}
+.home-hero:before{
+ opacity:.85!important;
+ background:
+  radial-gradient(circle at 4% 12%,#b24e45 0 5px,transparent 6px),
+  radial-gradient(circle at 7% 17%,#d0b77f 0 4px,transparent 5px),
+  radial-gradient(circle at 94% 17%,#b24e45 0 5px,transparent 6px),
+  radial-gradient(circle at 90% 23%,#d0b77f 0 4px,transparent 5px),
+  radial-gradient(circle at 8% 83%,#71865f 0 4px,transparent 5px),
+  radial-gradient(circle at 93% 82%,#71865f 0 4px,transparent 5px)!important;
+}
+.home-hero:after{
+ content:"✦  MERRY CHRISTMAS  ✦"!important;top:25px!important;right:6%!important;
+ color:#8e453f!important;font-size:12px!important;font-weight:bold;letter-spacing:3px!important;
+ background:rgba(255,250,239,.8);border:1px solid #d8c29d;border-radius:30px;padding:9px 15px;
+ box-shadow:0 4px 14px rgba(99,63,48,.1);
+}
+.home-hero .eyebrow{color:#9c5149!important;letter-spacing:2px}
+.primary-button{background:#8c4943!important;box-shadow:0 5px 14px rgba(112,57,52,.2),inset 0 0 0 1px rgba(255,240,210,.25)!important}
+.primary-button:hover{background:#713a37!important}
+.intro-strip{border-block:2px solid #d9c6a4!important;background:#f8f2e7!important}
+.intro-strip span{color:#9c5149!important}
+.product-card{border-radius:14px;overflow:hidden;box-shadow:0 7px 22px rgba(87,73,53,.08);transition:box-shadow .25s,transform .25s}
+.product-card:hover{box-shadow:0 13px 30px rgba(87,73,53,.16)}
+.product-card-image{border:1px solid rgba(166,126,91,.22);border-radius:12px;overflow:hidden}
+.product-category{color:#9a5149!important}
+.view-product{color:#914943!important;font-weight:700}
+.story-callout{border:1px solid #d6c4a4;box-shadow:inset 0 0 0 7px rgba(255,250,239,.42)}
+.site-footer{background:linear-gradient(135deg,#e7e9dc,#f0e8d9 52%,#e6e8da)!important;border-top:3px solid #a34e48!important}
+.site-footer:before{content:"❄  ❧  ✦  ❧  ❄"!important;color:#8d4b43!important;font-size:42px!important;letter-spacing:13px!important}
+.site-footer:after{background:#78413d;color:#fff4df!important;margin-top:12px;padding:15px 8px!important;font-size:9px!important;letter-spacing:2.5px!important}
+@keyframes christmasTwinkle{0%,100%{opacity:.72;filter:brightness(1)}50%{opacity:1;filter:brightness(1.35)}}
+.site-header:after{animation:christmasTwinkle 2.8s ease-in-out infinite}
+@media(max-width:900px){
+ .mistletoe-hanging{width:96px!important;height:116px!important;top:32px!important}
+}
+@media(max-width:650px){
+ .site-header{height:112px!important;padding-top:32px!important}
+ .christmas-ribbon{height:30px!important;font-size:7px!important;letter-spacing:1px!important;gap:5px!important}
+ .site-header:after{top:25px;height:13px;background-size:25% 13px}
+ .mistletoe-hanging{width:66px!important;height:80px!important;top:32px!important}
+ .mistletoe-left{left:-2px!important}.mistletoe-right{right:-2px!important}
+ .home-hero:after{top:10px!important;right:4%!important;font-size:8px!important;letter-spacing:1px!important;padding:6px 9px!important}
+ .site-footer:before{font-size:27px!important;letter-spacing:7px!important}
+ .site-footer:after{font-size:7px!important;letter-spacing:1px!important}
+}
+@media(prefers-reduced-motion:reduce){.site-header:after{animation:none}}
