@@ -163,3 +163,28 @@
  .home-hero{background:radial-gradient(circle at 92% 10%,rgba(174,153,113,.13) 0 2px,transparent 3px),linear-gradient(145deg,#f3f0e8,#eeede3)}
  .site-footer:after{font-size:7px;letter-spacing:1.3px}
 }
+
+
+/* Christmas season — visible, responsive treatment */
+.site-header{height:108px!important;padding-top:23px!important;position:sticky;top:0;z-index:30;overflow:visible}
+.site-header:before{display:none!important;content:none!important}
+.christmas-ribbon{position:absolute;top:0;left:0;right:0;height:23px;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 8px;background:#68745f;color:#fffaf0;font:8px/1 Arial,sans-serif;letter-spacing:1.45px;text-align:center;white-space:nowrap;z-index:5}
+.christmas-ribbon span{color:#dfcda7;font-size:10px}
+.site-brand{color:#68745f}
+.site-header .site-nav a:hover{color:#a17b6d}
+.site-header .bag-link{color:#68745f}
+.home-hero{background:radial-gradient(circle at 92% 12%,rgba(183,158,112,.18) 0 2px,transparent 3px),radial-gradient(circle at 86% 20%,rgba(183,158,112,.13) 0 1.5px,transparent 2.5px),linear-gradient(120deg,#f4f1e9 0%,#f0eee5 58%,#e9e9df 100%)}
+.home-hero:after{content:"✦";position:absolute;top:28px;right:8%;color:#b6a47e;font:24px Georgia;opacity:.55;pointer-events:none}
+.primary-button{background:#78866d!important}
+.primary-button:hover{background:#66765d!important}
+.product-card-image{outline:1px solid rgba(179,157,119,.2);outline-offset:-1px}
+.story-callout{background:radial-gradient(circle at 12% 20%,rgba(169,130,116,.10) 0 2px,transparent 3px),radial-gradient(circle at 88% 78%,rgba(169,130,116,.10) 0 2px,transparent 3px),#eeede3}
+.site-footer{background:#e7e8dc;border-top:1px solid #dedfd1}
+.site-footer:after{content:"✦  WISHING YOU A GENTLE, JOYFUL CHRISTMAS  ✦";display:block;text-align:center;padding:20px 8px 0;color:#78836c;font:8px Arial,sans-serif;letter-spacing:1.7px}
+@media(max-width:650px){
+ .site-header{height:100px!important;padding-top:23px!important}
+ .christmas-ribbon{height:23px;font-size:7px;letter-spacing:.8px;gap:6px}
+ .site-header .site-nav{top:100px!important}
+ .home-hero:after{top:16px;right:7%;font-size:19px}
+ .site-footer:after{font-size:7px;letter-spacing:1px}
+}
