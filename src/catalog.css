@@ -201,3 +201,70 @@
 @media(max-width:900px){.mistletoe-hanging{width:58px;height:76px;top:20px}.mistletoe-left{left:0}.mistletoe-right{right:0}}
 @media(max-width:650px){.mistletoe-hanging{width:42px;height:58px;top:22px;opacity:.82}.mistletoe-left{left:-4px}.mistletoe-right{right:-4px}.site-footer:before{font-size:24px;letter-spacing:10px}}
 @media(max-width:370px){.mistletoe-right{display:none}}
+
+
+/* Festive statement layer — intentionally more visible while preserving the cottagecore palette */
+.christmas-ribbon{
+  height:30px!important;
+  background:linear-gradient(90deg,#743e3c 0%,#8c5149 48%,#743e3c 100%)!important;
+  color:#fff8e9!important;
+  font-size:9px!important;
+  letter-spacing:2px!important;
+  gap:14px!important;
+  box-shadow:0 2px 9px rgba(83,48,42,.16);
+}
+.christmas-ribbon span{color:#e7cf9e!important;font-size:13px!important}
+.site-header{height:116px!important;padding-top:30px!important}
+.mistletoe-hanging{
+  top:27px!important;width:112px!important;height:132px!important;
+  opacity:1!important;filter:drop-shadow(0 5px 5px rgba(62,69,49,.16))!important;
+}
+.mistletoe-left{left:1.5%!important;transform:rotate(-9deg) scale(1.05)!important}
+.mistletoe-right{right:1.5%!important;transform:scaleX(-1) rotate(-9deg) scale(1.05)!important}
+.mistletoe-hanging svg path:first-child{stroke:#8c6b43!important;stroke-width:3.2!important}
+.mistletoe-hanging svg path:nth-child(2){fill:#71835e!important;stroke:#4f6748!important;stroke-width:1.5!important}
+.mistletoe-hanging svg circle{fill:#a94e49!important;stroke:#f0d9bd!important;stroke-width:1.1!important}
+.home-hero{position:relative;overflow:hidden}
+.home-hero:before{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.55;
+  background:
+    radial-gradient(circle at 4% 12%,#b24e45 0 4px,transparent 5px),
+    radial-gradient(circle at 7% 17%,#d0b77f 0 3px,transparent 4px),
+    radial-gradient(circle at 95% 78%,#b24e45 0 4px,transparent 5px),
+    radial-gradient(circle at 91% 83%,#d0b77f 0 3px,transparent 4px);
+}
+.home-hero:after{
+  content:"✦  MERRY & BRIGHT  ✦";position:absolute;top:22px;right:7%;z-index:1;
+  color:#986e51;font:10px Georgia,serif;letter-spacing:2.4px;opacity:.9;pointer-events:none;
+}
+.hero-content,.hero-image-panel{position:relative;z-index:2}
+.hero-content .eyebrow:before{content:"✦ ";color:#a94e49}
+.intro-strip{position:relative}
+.intro-strip:before,.intro-strip:after{content:"✦  ❧";position:absolute;top:50%;transform:translateY(-50%);color:#a94e49;font:22px Georgia;letter-spacing:5px;opacity:.8}
+.intro-strip:before{left:2.5%}.intro-strip:after{right:2.5%;transform:translateY(-50%) scaleX(-1)}
+.story-callout{position:relative;overflow:hidden}
+.story-callout:before,.story-callout:after{
+  position:absolute;top:18px;color:#9b554c;font:34px Georgia;opacity:.8;pointer-events:none
+}
+.story-callout:before{content:"❧";left:5%;transform:rotate(-25deg)}
+.story-callout:after{content:"❧";right:5%;transform:scaleX(-1) rotate(-25deg)}
+.site-footer:before{content:"❧  ✦  ❧  ✦  ❧"!important;color:#75875f!important;font-size:38px!important;letter-spacing:14px!important;opacity:1!important;padding:0 0 18px!important}
+.site-footer:after{color:#8e554b!important;font-size:9px!important;letter-spacing:2.2px!important;font-weight:600}
+@media(max-width:900px){
+ .mistletoe-hanging{width:82px!important;height:104px!important;top:28px!important}
+ .mistletoe-left{left:0!important}.mistletoe-right{right:0!important}
+}
+@media(max-width:650px){
+ .site-header{height:104px!important;padding-top:27px!important}
+ .christmas-ribbon{height:27px!important;font-size:7px!important;letter-spacing:.9px!important;gap:7px!important}
+ .mistletoe-hanging{width:53px!important;height:70px!important;top:29px!important;opacity:1!important}
+ .mistletoe-left{left:-2px!important}.mistletoe-right{right:-2px!important}
+ .home-hero:after{top:12px;right:6%;font-size:8px;letter-spacing:1.4px}
+ .intro-strip:before,.intro-strip:after{font-size:15px;letter-spacing:1px}
+ .intro-strip:before{left:1%}.intro-strip:after{right:1%}
+ .story-callout:before{left:2%;top:8px;font-size:24px}
+ .story-callout:after{right:2%;top:8px;font-size:24px}
+ .site-footer:before{font-size:25px!important;letter-spacing:7px!important}
+ .site-footer:after{font-size:7px!important;letter-spacing:1.1px!important}
+}
+@media(max-width:370px){.mistletoe-right{display:block!important}}
